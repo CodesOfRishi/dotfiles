@@ -19,7 +19,6 @@ alias fgrep="fgrep --color=auto"
 alias egrep="egrep --color=auto"
 # alias bat="batcat"
 alias v="nvim-linux-x86_64-0.13.0.appimage"
-alias nvim="nvim-linux-x86_64-0.13.0.appimage"
 alias wget='wget --hsts-file=$XDG_DATA_HOME/wget-hsts'
 
 # # Add an "alert" alias for long running commands.  Use like so:
