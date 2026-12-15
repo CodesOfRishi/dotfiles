@@ -21,12 +21,12 @@ fl() {
 	fi
 
 	if [[ -z "${2}" ]]; then
-		local -a delimiter=( "" "" "󰇙" "󰴼" "󱋱" "󰇝" "" "󰿊" "󰤃" "" "" "󰕎" "" "󰜘" "󰕏" "󰘢" )
+		local -a delimiter=("" "" "󰇙" "󰴼" "󱋱" "󰇝" "" "󰿊" "󰤃" "" "" "󰕎" "" "󰜘" "󰕏" "󰘢")
 		local delim
 		local all_delims_present=0
 		for delim in "${delimiter[@]}"; do
 			command grep --silent -F "${delim}" "${1}" || break
-			(( all_delims_present++ ))
+			((all_delims_present++))
 		done
 
 		[[ "${all_delims_present}" -eq "${#delimiter[@]}" ]] && {
@@ -38,7 +38,6 @@ fl() {
 	else
 		local delim && delim="${2}"
 	fi
-
 
 	local line
 	local line_no
