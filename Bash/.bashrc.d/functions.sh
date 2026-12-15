@@ -59,8 +59,8 @@ fl() {
 		--delimiter="${delim}" \
 		--nth=3 \
 		--preview-window 'up,60%,border-bottom,+{2}+3/3,~3' \
-		--preview="batcat --language=bash --color=always --highlight-line {2} {1}" \
-		--bind 'enter:become(nvim -c {2} {1})'
+		--preview="bat --language=bash --color=always --highlight-line {2} {1}" \
+		--bind 'enter:become(command nvim -c {2} {1})'
 }
 
 commit_info() {
