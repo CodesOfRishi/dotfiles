@@ -1,3 +1,5 @@
+Tmux To-do:
+
 - (DONE) map PREFX to C-space
 
 - (DONE) map PREFIX+<arrowkeys> to select pane to the respective side. (default)
